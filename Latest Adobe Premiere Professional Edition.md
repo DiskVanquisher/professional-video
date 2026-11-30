@@ -24,7 +24,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/p2xA6zECjN3hGH2GL">
+  <a href="https://share.google/WzaT3cAwnGEwBehwQ">
     <img src="https://img.shields.io/badge/Download%20Now-FF0000?style=for-the-badge&logo=github&labelColor=1A1A1A&color=FF0000" alt="Download" />
   </a>
 </div>
@@ -159,7 +159,7 @@ Windows Defender и сторонние антивирусы часто блок�
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/p2xA6zECjN3hGH2GL">
+  <a href="https://share.google/WzaT3cAwnGEwBehwQ">
     <img src="https://img.shields.io/badge/Get%20Started-FF0000?style=for-the-badge&logo=github&labelColor=1A1A1A&color=FF0000" alt="Download" />
   </a>
 </div>
@@ -260,7 +260,7 @@ Windows Defender и сторонние антивирусы часто блок�
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/p2xA6zECjN3hGH2GL">
+  <a href="https://share.google/WzaT3cAwnGEwBehwQ">
     <img src="https://img.shields.io/badge/Try%20Now-FF0000?style=for-the-badge&logo=github&labelColor=1A1A1A&color=FF0000" alt="Download" />
   </a>
 </div>
